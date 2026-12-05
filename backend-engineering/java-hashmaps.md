@@ -21,3 +21,8 @@ public double howMuchDoIOweTo(String toWhom) {
     }
     return 0.0;
 }
+```
+for a class to be used as a HashMap's key, we need to define for it:
+
+- the `equals` method, so that all equal or approximately equal objects cause the comparison to return true and all false for all the rest
+- the `hashCode` method, so that as few objects as possible end up with the same hash value
