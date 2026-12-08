@@ -35,4 +35,10 @@ A structured repository documenting my daily learnings in backend systems, netwo
 | 0053 | Maximum Subarray | Arrays & Hashing | Java | Medium | [Code](./leetcode/arrays-and-hashing/max-sub-array.java) |
 | 0121 | Best Time to Buy and Sell Stock| Arrays & Hashing | Java | Easy | [Code](./leetcode/arrays-and-hashing/best-time-to-buy-and-sell-stock.java) |
 | 0152 | Maximum Product Subarray | Arrays & Hashing | Java | Medium | [Code](./leetcode/arrays-and-hashing/maximum-product-subarray.java) |
+| 0238 | Product of Array Except Self | Arrays | Java | Medium | [Code](./leetcode/arrays-and-hashing/product-of-array-except-self.java) |
+| 0189 | Rotate Array| Arrays | Java | Medium | [Code](./leetcode/arrays-and-hashing/rotate-array.java) |
+| 0485 | Max Consecutive Ones | Arrays  | Java | Easy | [Code](./leetcode/arrays-and-hashing/max-consecutive-ones.java) |
+| 0036 | Valid Sudoku | Arrays & Hashing | Java | Medium | [Code](./leetcode/arrays-and-hashing/valid-sudoku.java) |
+| 0973 | K Closest Points to Origin | Arrays | Java | Medium | [Code](./leetcode/arrays-and-hashing/k-closest-points-to-origin.java) |
+
 
