@@ -40,5 +40,7 @@ A structured repository documenting my daily learnings in backend systems, netwo
 | 0485 | Max Consecutive Ones | Arrays  | Java | Easy | [Code](./leetcode/arrays-and-hashing/max-consecutive-ones.java) |
 | 0036 | Valid Sudoku | Arrays & Hashing | Java | Medium | [Code](./leetcode/arrays-and-hashing/valid-sudoku.java) |
 | 0973 | K Closest Points to Origin | Arrays | Java | Medium | [Code](./leetcode/arrays-and-hashing/k-closest-points-to-origin.java) |
+| 0271 | Encode and Decode | Arrays | Java | Medium | [Code](./leetcode/encode-and-decode-strings.java) |
+
 
 
